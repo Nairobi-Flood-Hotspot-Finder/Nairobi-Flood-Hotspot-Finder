@@ -1,0 +1,10 @@
+feature_name,decision,encoding
+elevation,keep,standardised for Logistic Regression only
+slope,keep,standardised for Logistic Regression only
+local_relief_100,drop,standardised for Logistic Regression only
+local_relief_500,keep,standardised for Logistic Regression only
+concavity,drop,standardised for Logistic Regression only
+builtup_100,drop,standardised for Logistic Regression only
+builtup_500,keep,standardised for Logistic Regression only
+dist_river,keep,standardised for Logistic Regression only
+land_cover,keep,one-hot

@@ -1,0 +1,17 @@
+feature_name,role,included_in_modelling_inputs,data_type
+elevation,predictor,True,float64
+slope,predictor,True,float64
+local_relief_100,predictor,True,float64
+local_relief_500,predictor,True,float64
+concavity,predictor,True,float64
+land_cover,predictor,True,int64
+builtup_100,predictor,True,float64
+builtup_500,predictor,True,float64
+dist_river,predictor,True,float64
+flooded,target,False,int64
+point_id,metadata,False,int64
+lon,metadata,False,float64
+lat,metadata,False,float64
+block_id,metadata,False,object
+dist_drain,excluded,False,float64
+dist_stream,excluded,False,float64
