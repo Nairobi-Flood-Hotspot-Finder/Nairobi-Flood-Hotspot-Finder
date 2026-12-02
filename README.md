@@ -195,7 +195,7 @@ Potential future enhancements include:
 
 ## 12. Team Members
 
-This project was developed collaboratively by a team of five Moringa School Data Science students:
+This project was developed collaboratively by a team named **Chaos to Clarity** of five Moringa School Data Science students:
 
 - **Joy Wambua**
 - **Owen**
